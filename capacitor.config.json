@@ -1,0 +1,8 @@
+{
+  "appId": "com.pixelai.studio",
+  "appName": "PIXEL AI STUDIO",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  }
+}
